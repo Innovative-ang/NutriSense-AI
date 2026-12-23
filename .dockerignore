@@ -1,0 +1,12 @@
+.venv/
+**/.venv/
+.env
+**/.env
+!backend/.env.example
+**/__pycache__/
+frontend/node_modules/
+frontend/.next/
+Datasets/nhanes/
+Datasets/deficiency_training/
+*.log
+.git/

@@ -1,0 +1,21 @@
+# Python environments and caches
+.venv/
+**/.venv/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Local secrets
+.env
+**/.env
+!**/.env.example
+
+# Next.js dependencies and build output
+**/node_modules/
+**/.next/
+**/out/
+
+# Local database files (keep existing files locally; do not commit them)
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3

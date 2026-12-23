@@ -1,0 +1,21 @@
+{
+  "name": "NutriSense AI — Nutrition Intelligence",
+  "short_name": "NutriSense AI",
+  "description": "AI-powered nutrition tracking, micronutrient deficiency screening, and personalized meal planning.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6faf8",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/nutrisense-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

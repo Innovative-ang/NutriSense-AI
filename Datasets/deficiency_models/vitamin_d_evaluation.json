@@ -1,0 +1,357 @@
+{
+  "selected_model": "Logistic Regression",
+  "selected_feature_set": "two_day_plus_supplements",
+  "validation_comparison": [
+    {
+      "model": "Logistic Regression",
+      "feature_set": "one_day",
+      "roc_auc": 0.692661250069325,
+      "pr_auc": 0.1501139287276723,
+      "brier_score": 0.2269341703495642,
+      "decision_threshold": 0.5,
+      "f1_at_threshold": 0.2125984251968504,
+      "sensitivity_at_threshold": 0.7105263157894737,
+      "specificity_at_threshold": 0.6016859852476291,
+      "prevalence": 0.07414634146341463,
+      "n": 1025
+    },
+    {
+      "model": "Random Forest",
+      "feature_set": "one_day",
+      "roc_auc": 0.6429551882868393,
+      "pr_auc": 0.11653732062895067,
+      "brier_score": 0.08580345286090958,
+      "decision_threshold": 0.5,
+      "f1_at_threshold": 0.022222222222222223,
+      "sensitivity_at_threshold": 0.013157894736842105,
+      "specificity_at_threshold": 0.9863013698630136,
+      "prevalence": 0.07414634146341463,
+      "n": 1025
+    },
+    {
+      "model": "Extra Trees",
+      "feature_set": "one_day",
+      "roc_auc": 0.6674407964061893,
+      "pr_auc": 0.13930081590644386,
+      "brier_score": 0.17259611516211887,
+      "decision_threshold": 0.5,
+      "f1_at_threshold": 0.18502202643171806,
+      "sensitivity_at_threshold": 0.27631578947368424,
+      "specificity_at_threshold": 0.863013698630137,
+      "prevalence": 0.07414634146341463,
+      "n": 1025
+    },
+    {
+      "model": "Gradient Boosting",
+      "feature_set": "one_day",
+      "roc_auc": 0.6293536132216737,
+      "pr_auc": 0.10604512111628567,
+      "brier_score": 0.07409447008917287,
+      "decision_threshold": 0.5,
+      "f1_at_threshold": 0.0,
+      "sensitivity_at_threshold": 0.0,
+      "specificity_at_threshold": 0.9926238145416227,
+      "prevalence": 0.07414634146341463,
+      "n": 1025
+    },
+    {
+      "model": "Neural Network",
+      "feature_set": "one_day",
+      "roc_auc": 0.4158185902057568,
+      "pr_auc": 0.06231621221437847,
+      "brier_score": 0.09999915745081417,
+      "decision_threshold": 0.5,
+      "f1_at_threshold": 0.0,
+      "sensitivity_at_threshold": 0.0,
+      "specificity_at_threshold": 1.0,
+      "prevalence": 0.07414634146341463,
+      "n": 1025
+    },
+    {
+      "model": "XGBoost",
+      "feature_set": "one_day",
+      "roc_auc": 0.64948560811935,
+      "pr_auc": 0.11157803071582298,
+      "brier_score": 0.06942327800097241,
+      "decision_threshold": 0.5,
+      "f1_at_threshold": 0.0,
+      "sensitivity_at_threshold": 0.0,
+      "specificity_at_threshold": 1.0,
+      "prevalence": 0.07414634146341463,
+      "n": 1025
+    },
+    {
+      "model": "Logistic Regression",
+      "feature_set": "two_day_average",
+      "roc_auc": 0.7193375298097722,
+      "pr_auc": 0.16455753254881575,
+      "brier_score": 0.22623923861472162,
+      "decision_threshold": 0.5,
+      "f1_at_threshold": 0.2265625,
+      "sensitivity_at_threshold": 0.7631578947368421,
+      "specificity_at_threshold": 0.6016859852476291,
+      "prevalence": 0.07414634146341463,
+      "n": 1025
+    },
+    {
+      "model": "Random Forest",
+      "feature_set": "two_day_average",
+      "roc_auc": 0.6953510620597858,
+      "pr_auc": 0.13578954487560077,
+      "brier_score": 0.08670222364825234,
+      "decision_threshold": 0.5,
+      "f1_at_threshold": 0.09433962264150944,
+      "sensitivity_at_threshold": 0.06578947368421052,
+      "specificity_at_threshold": 0.9736564805057956,
+      "prevalence": 0.07414634146341463,
+      "n": 1025
+    },
+    {
+      "model": "Extra Trees",
+      "feature_set": "two_day_average",
+      "roc_auc": 0.6945746214852199,
+      "pr_auc": 0.16311962662605878,
+      "brier_score": 0.17142819475807614,
+      "decision_threshold": 0.5,
+      "f1_at_threshold": 0.21641791044776118,
+      "sensitivity_at_threshold": 0.3815789473684211,
+      "specificity_at_threshold": 0.8282402528977871,
+      "prevalence": 0.07414634146341463,
+      "n": 1025
+    },
+    {
+      "model": "Gradient Boosting",
+      "feature_set": "two_day_average",
+      "roc_auc": 0.6719885197715046,
+      "pr_auc": 0.11491641566828992,
+      "brier_score": 0.07468611320623422,
+      "decision_threshold": 0.5,
+      "f1_at_threshold": 0.0,
+      "sensitivity_at_threshold": 0.0,
+      "specificity_at_threshold": 0.9915700737618546,
+      "prevalence": 0.07414634146341463,
+      "n": 1025
+    },
+    {
+      "model": "Neural Network",
+      "feature_set": "two_day_average",
+      "roc_auc": 0.40862264988076097,
+      "pr_auc": 0.06064928720575516,
+      "brier_score": 0.10019976446318248,
+      "decision_threshold": 0.5,
+      "f1_at_threshold": 0.0,
+      "sensitivity_at_threshold": 0.0,
+      "specificity_at_threshold": 1.0,
+      "prevalence": 0.07414634146341463,
+      "n": 1025
+    },
+    {
+      "model": "XGBoost",
+      "feature_set": "two_day_average",
+      "roc_auc": 0.6879471465808885,
+      "pr_auc": 0.1325067889632518,
+      "brier_score": 0.06820587136357686,
+      "decision_threshold": 0.5,
+      "f1_at_threshold": 0.0,
+      "sensitivity_at_threshold": 0.0,
+      "specificity_at_threshold": 1.0,
+      "prevalence": 0.07414634146341463,
+      "n": 1025
+    },
+    {
+      "model": "Logistic Regression",
+      "feature_set": "two_day_plus_supplements",
+      "roc_auc": 0.762513171759747,
+      "pr_auc": 0.19202084224845095,
+      "brier_score": 0.2134955226767247,
+      "decision_threshold": 0.5,
+      "f1_at_threshold": 0.23985239852398524,
+      "sensitivity_at_threshold": 0.8552631578947368,
+      "specificity_at_threshold": 0.5774499473129611,
+      "prevalence": 0.07414634146341463,
+      "n": 1025
+    },
+    {
+      "model": "Random Forest",
+      "feature_set": "two_day_plus_supplements",
+      "roc_auc": 0.7535841051522378,
+      "pr_auc": 0.17764124311219254,
+      "brier_score": 0.08343187623216068,
+      "decision_threshold": 0.5,
+      "f1_at_threshold": 0.1415929203539823,
+      "sensitivity_at_threshold": 0.10526315789473684,
+      "specificity_at_threshold": 0.9694415173867229,
+      "prevalence": 0.07414634146341463,
+      "n": 1025
+    },
+    {
+      "model": "Extra Trees",
+      "feature_set": "two_day_plus_supplements",
+      "roc_auc": 0.741105595918141,
+      "pr_auc": 0.17087806244187326,
+      "brier_score": 0.1546044875087753,
+      "decision_threshold": 0.5,
+      "f1_at_threshold": 0.2391304347826087,
+      "sensitivity_at_threshold": 0.5789473684210527,
+      "specificity_at_threshold": 0.7386722866174921,
+      "prevalence": 0.07414634146341463,
+      "n": 1025
+    },
+    {
+      "model": "Gradient Boosting",
+      "feature_set": "two_day_plus_supplements",
+      "roc_auc": 0.7569255726249238,
+      "pr_auc": 0.17074371433362706,
+      "brier_score": 0.06909649558360399,
+      "decision_threshold": 0.5,
+      "f1_at_threshold": 0.0,
+      "sensitivity_at_threshold": 0.0,
+      "specificity_at_threshold": 0.9905163329820864,
+      "prevalence": 0.07414634146341463,
+      "n": 1025
+    },
+    {
+      "model": "Neural Network",
+      "feature_set": "two_day_plus_supplements",
+      "roc_auc": 0.4647343464034164,
+      "pr_auc": 0.0791917165792855,
+      "brier_score": 0.11095919358900913,
+      "decision_threshold": 0.5,
+      "f1_at_threshold": 0.0,
+      "sensitivity_at_threshold": 0.0,
+      "specificity_at_threshold": 1.0,
+      "prevalence": 0.07414634146341463,
+      "n": 1025
+    },
+    {
+      "model": "XGBoost",
+      "feature_set": "two_day_plus_supplements",
+      "roc_auc": 0.7535425101214575,
+      "pr_auc": 0.1780281665288105,
+      "brier_score": 0.0659303472295471,
+      "decision_threshold": 0.5,
+      "f1_at_threshold": 0.0,
+      "sensitivity_at_threshold": 0.0,
+      "specificity_at_threshold": 1.0,
+      "prevalence": 0.07414634146341463,
+      "n": 1025
+    }
+  ],
+  "test_metrics_raw": {
+    "roc_auc": 0.7575065618343478,
+    "pr_auc": 0.21345346942293242,
+    "brier_score": 0.2047197559339152,
+    "decision_threshold": 0.5,
+    "f1_at_threshold": 0.2580392156862745,
+    "sensitivity_at_threshold": 0.7966101694915254,
+    "specificity_at_threshold": 0.6002653106345346,
+    "prevalence": 0.0836709886547812,
+    "n": 4936
+  },
+  "test_metrics_calibrated": {
+    "roc_auc": 0.7574514226185345,
+    "pr_auc": 0.21371313496288916,
+    "brier_score": 0.07170122104457223,
+    "decision_threshold": 0.08418249849672572,
+    "f1_at_threshold": 0.26216908625106744,
+    "sensitivity_at_threshold": 0.7433414043583535,
+    "specificity_at_threshold": 0.6413884589873977,
+    "prevalence": 0.0836709886547812,
+    "n": 4936
+  },
+  "screening_threshold_selected_on_validation": 0.08418249849672572,
+  "threshold_policy": "highest threshold with >=80% sensitivity on validation; test metrics are independent evaluation",
+  "features": [
+    "RIDAGEYR",
+    "RIAGENDR",
+    "BMXBMI",
+    "AVG2D_VITD",
+    "AVG2D_TFAT",
+    "AVG2D_PROTEIN",
+    "AVG2D_KCAL",
+    "SUPP_USE",
+    "SUPP_VITD"
+  ],
+  "dataset": "vitamin_d_2015-2016.csv;vitamin_d_2017-2018.csv",
+  "target_definition": "Non-pregnant adults 20+ with serum 25(OH)D <30 nmol/L, the National Academies/FNB risk-of-deficiency threshold summarized by NIH ODS.",
+  "label_source": "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/",
+  "train_rows": 4098,
+  "validation_rows": 1025,
+  "test_rows": 4936,
+  "evaluation_strategy": "temporal_cycle_holdout",
+  "test_cycle": "2017-2018",
+  "calibrated": true,
+  "deployment_status": "trained",
+  "deployment_gate": {
+    "min_roc_auc": 0.6,
+    "min_pr_auc_lift": 1.25,
+    "min_specificity_at_screening_threshold": 0.5,
+    "observed_pr_auc_lift": 2.5542083151981134,
+    "observed_specificity_at_screening_threshold": 0.6413884589873977
+  },
+  "input_ranges": {
+    "RIDAGEYR": [
+      20.0,
+      80.0
+    ],
+    "RIAGENDR": [
+      1.0,
+      2.0
+    ],
+    "BMXBMI": [
+      14.5,
+      67.3
+    ],
+    "AVG2D_VITD": [
+      0.0,
+      49.8
+    ],
+    "AVG2D_TFAT": [
+      4.390000000000001,
+      444.88
+    ],
+    "AVG2D_PROTEIN": [
+      2.58,
+      335.83000000000004
+    ],
+    "AVG2D_KCAL": [
+      110.0,
+      8491.5
+    ],
+    "SUPP_USE": [
+      0.0,
+      1.0
+    ],
+    "SUPP_VITD": [
+      0.0,
+      1275.0
+    ]
+  },
+  "shipped_artifact_audit": {
+    "sha256": "256ce3c23996e96e0d37f2e3998a87df6215dc481101c91bb2ce0f3b75abc93c",
+    "holdout": "2017-2018",
+    "metrics": {
+      "roc_auc": 0.7567988526760452,
+      "pr_auc": 0.21225243928518442,
+      "brier_score": 0.07173911768253867,
+      "decision_threshold": 0.08418249849672572,
+      "f1_at_threshold": 0.26109660574412535,
+      "sensitivity_at_threshold": 0.7263922518159807,
+      "specificity_at_threshold": 0.6495688702188813,
+      "prevalence": 0.0836709886547812,
+      "n": 4936
+    },
+    "in_range_metrics": {
+      "roc_auc": 0.7562238855530037,
+      "pr_auc": 0.2067006230305411,
+      "brier_score": 0.06905407701580543,
+      "decision_threshold": 0.08418249849672572,
+      "f1_at_threshold": 0.25160335471139617,
+      "sensitivity_at_threshold": 0.7183098591549296,
+      "specificity_at_threshold": 0.6520137524557956,
+      "prevalence": 0.08018974474813644,
+      "n": 4427
+    },
+    "in_range_rows": 4427
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "passed": true,
+  "development_n": 4234,
+  "holdout_n": 3872,
+  "holdout_outcome_by_evidence": [
+    [
+      2980,
+      713
+    ],
+    [
+      97,
+      82
+    ]
+  ],
+  "holdout_metrics": {
+    "prior": {
+      "prior": {
+        "brier": 0.04012427607867431,
+        "log_loss": 0.15280662399377587
+      },
+      "posterior": {
+        "brier": 0.039809462519172695,
+        "log_loss": 0.15059726066916088
+      }
+    },
+    "imputed_prior": {
+      "prior": {
+        "brier": 0.04257294825995862,
+        "log_loss": 0.17781138403589264
+      },
+      "posterior": {
+        "brier": 0.042159928460667746,
+        "log_loss": 0.17462814065627183
+      }
+    }
+  },
+  "evidence": {
+    "marker": "serum_cotinine",
+    "marker_aliases": [
+      "Serum cotinine",
+      "Cotinine (serum)",
+      "Cotinine, serum"
+    ],
+    "display_name": "Serum cotinine",
+    "unit": "ng/mL",
+    "cutoff": 3.0,
+    "positive_direction": "at_or_above",
+    "evidence_value_range": [
+      0.0,
+      1820.0
+    ],
+    "conditional_lr_negative": 0.9365692824537742,
+    "conditional_lr_positive": 1.4912920224002026,
+    "prior_artifact_sha256": "256ce3c23996e96e0d37f2e3998a87df6215dc481101c91bb2ce0f3b75abc93c",
+    "likelihood_ratio_source": "CDC NHANES 2013–2014 (VID_H, COT_H, DEMO_H, BMX_H, DR1TOT_H, DR2TOT_H, DSQTOT_H)",
+    "validation_source": "CDC NHANES 2021–2023 (VID_L, COT_L, DEMO_L, BMX_L, DR1TOT_L, DR2TOT_L, DSQTOT_L)",
+    "validation_cohort": "Nonpregnant adults ages 20–80 with in-range prior inputs, two reliable recalls and matched serum measurements",
+    "validation_data_origin": "observed"
+  },
+  "input_sha256": {
+    "DEMO_H.xpt": "f8f0cbb3085a323d4cde22349b164878fea1e64dbc404e65b5815c7816b547d7",
+    "DEMO_L.xpt": "ca4374a158b493b8b0163e1388da21d57a18d1b9cecff2aa4e2fa2bec494fe23",
+    "BMX_H.xpt": "fd5e9fc6e6aab0a4aee6e699f51497bbc9b62101f7f43aee924c473e38fd9442",
+    "BMX_L.xpt": "44440c416d9ad709e8b1708a5975378ab4d5b18edc39eb5015c2ae7186500170",
+    "DR1TOT_H.xpt": "4fc45d48cf8a4bdcca615efa895e7e05414ca4d549bd75c8115e06abcc86cdc3",
+    "DR1TOT_L.xpt": "73a3097aab64000f9c1d138367363ca605968b691e349981132bd6032ca6c9ef",
+    "DR2TOT_H.xpt": "12fa3550afbd57ec62d1543c668f1736387f3421fc6668369b5fa4c15a369f91",
+    "DR2TOT_L.xpt": "516b2d97e87bbf2b4f9b35611050d328924db9cd1494eadcf8503a520c795862",
+    "VID_H.xpt": "1fd6e73b0b8b27098a652cb72bfc30d38d2cbd36daafeebee18a6cb68d0c1b01",
+    "VID_L.xpt": "5901de08d633fa31f2199af53e49f434e89a2bf2cc26539b84d1787f85166fa7",
+    "COT_H.xpt": "654c3f8c013b24a61a8cea3acabda84495c8ef3e3aa483016c2fd00f69005e8f",
+    "COT_L.xpt": "3e7a156938db44abe249b339a79f4eeae18467a1a261cb8c1f91b3f2f9c3d19b",
+    "DSQTOT_H.xpt": "c41ade54c6cce807566c1d9c7c9a20a5e63233ac0f70b52f0cf4bfde15f5d42d",
+    "DSQTOT_L.xpt": "8ee3e55578f56918a190100bb321a0b580f824ca3cc439901f2fd707dbe695f8"
+  }
+}

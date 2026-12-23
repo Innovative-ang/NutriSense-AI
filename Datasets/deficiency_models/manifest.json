@@ -1,0 +1,345 @@
+{
+  "version": 2,
+  "models": {
+    "ferritin": {
+      "status": "low_skill_not_deployable",
+      "artifact": "ferritin.joblib",
+      "features": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "AVG2D_IRON",
+        "AVG2D_VITC",
+        "AVG2D_PROTEIN",
+        "AVG2D_ZINC",
+        "AVG2D_FDFE"
+      ],
+      "background": "ferritin_background.csv",
+      "dataset": "ferritin_2015-2016.csv;ferritin_2017-2018.csv",
+      "target_definition": "Non-pregnant adults 20+ with ferritin <15 ng/mL and hs-CRP <=5 mg/L; rows with elevated inflammation are excluded.",
+      "label_source": "https://www.who.int/publications/i/item/9789240000124",
+      "feature_set": "two_day_average",
+      "metrics": {
+        "roc_auc": 0.5933880054489572,
+        "pr_auc": 0.06352809898031822,
+        "brier_score": 0.07113053866327226,
+        "decision_threshold": 0.1899008641841206,
+        "f1_at_threshold": 0.13386880856760375,
+        "sensitivity_at_threshold": 0.7317073170731707,
+        "specificity_at_threshold": 0.47067078304799326,
+        "prevalence": 0.05440552016985138,
+        "n": 3768
+      },
+      "lab_input": "ferritin",
+      "lab_unit": "ng/mL",
+      "lab_cutoff": 15.0,
+      "classification_threshold": 0.1899008641841206,
+      "threshold_policy": "highest threshold with >=80% sensitivity on validation; test metrics are independent evaluation",
+      "evaluation_strategy": "temporal_cycle_holdout",
+      "test_cycle": "2017-2018",
+      "calibrated": true
+    },
+    "vitamin_d": {
+      "status": "trained",
+      "artifact": "vitamin_d.joblib",
+      "features": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "AVG2D_VITD",
+        "AVG2D_TFAT",
+        "AVG2D_PROTEIN",
+        "AVG2D_KCAL",
+        "SUPP_USE",
+        "SUPP_VITD"
+      ],
+      "background": "vitamin_d_background.csv",
+      "dataset": "vitamin_d_2015-2016.csv;vitamin_d_2017-2018.csv",
+      "target_definition": "Non-pregnant adults 20+ with serum 25(OH)D <30 nmol/L, the National Academies/FNB risk-of-deficiency threshold summarized by NIH ODS.",
+      "label_source": "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/",
+      "feature_set": "two_day_plus_supplements",
+      "metrics": {
+        "roc_auc": 0.7567988526760452,
+        "pr_auc": 0.21225243928518442,
+        "brier_score": 0.07173911768253867,
+        "decision_threshold": 0.08418249849672572,
+        "f1_at_threshold": 0.26109660574412535,
+        "sensitivity_at_threshold": 0.7263922518159807,
+        "specificity_at_threshold": 0.6495688702188813,
+        "prevalence": 0.0836709886547812,
+        "n": 4936
+      },
+      "lab_input": "vitamin_d",
+      "lab_unit": "nmol/L",
+      "lab_cutoff": 30.0,
+      "classification_threshold": 0.08418249849672572,
+      "threshold_policy": "highest threshold with >=80% sensitivity on validation; test metrics are independent evaluation",
+      "evaluation_strategy": "temporal_cycle_holdout",
+      "test_cycle": "2017-2018",
+      "calibrated": true,
+      "input_ranges": {
+        "RIDAGEYR": [
+          20.0,
+          80.0
+        ],
+        "RIAGENDR": [
+          1.0,
+          2.0
+        ],
+        "BMXBMI": [
+          14.5,
+          67.3
+        ],
+        "AVG2D_VITD": [
+          0.0,
+          49.8
+        ],
+        "AVG2D_TFAT": [
+          4.390000000000001,
+          444.88
+        ],
+        "AVG2D_PROTEIN": [
+          2.58,
+          335.83000000000004
+        ],
+        "AVG2D_KCAL": [
+          110.0,
+          8491.5
+        ],
+        "SUPP_USE": [
+          0.0,
+          1.0
+        ],
+        "SUPP_VITD": [
+          0.0,
+          1275.0
+        ]
+      },
+      "shipped_artifact_audit": {
+        "sha256": "256ce3c23996e96e0d37f2e3998a87df6215dc481101c91bb2ce0f3b75abc93c",
+        "holdout": "2017-2018",
+        "in_range_metrics": {
+          "roc_auc": 0.7562238855530037,
+          "pr_auc": 0.2067006230305411,
+          "brier_score": 0.06905407701580543,
+          "decision_threshold": 0.08418249849672572,
+          "f1_at_threshold": 0.25160335471139617,
+          "sensitivity_at_threshold": 0.7183098591549296,
+          "specificity_at_threshold": 0.6520137524557956,
+          "prevalence": 0.08018974474813644,
+          "n": 4427
+        },
+        "in_range_rows": 4427
+      },
+      "bayesian_evidence": {
+        "marker": "serum_cotinine",
+        "marker_aliases": [
+          "Serum cotinine",
+          "Cotinine (serum)",
+          "Cotinine, serum"
+        ],
+        "display_name": "Serum cotinine",
+        "unit": "ng/mL",
+        "cutoff": 3.0,
+        "positive_direction": "at_or_above",
+        "evidence_value_range": [
+          0.0,
+          1820.0
+        ],
+        "conditional_lr_negative": 0.9365692824537742,
+        "conditional_lr_positive": 1.4912920224002026,
+        "prior_artifact_sha256": "256ce3c23996e96e0d37f2e3998a87df6215dc481101c91bb2ce0f3b75abc93c",
+        "likelihood_ratio_source": "CDC NHANES 2013–2014 (VID_H, COT_H, DEMO_H, BMX_H, DR1TOT_H, DR2TOT_H, DSQTOT_H)",
+        "validation_source": "CDC NHANES 2021–2023 (VID_L, COT_L, DEMO_L, BMX_L, DR1TOT_L, DR2TOT_L, DSQTOT_L)",
+        "validation_cohort": "Nonpregnant adults ages 20–80 with in-range prior inputs, two reliable recalls and matched serum measurements",
+        "validation_data_origin": "observed",
+        "independent_validation_reviewed": true,
+        "audit": "vitamin_d_bayesian_audit.json"
+      }
+    },
+    "vitamin_c": {
+      "status": "trained",
+      "artifact": "vitamin_c.joblib",
+      "features": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "AVG2D_VITC",
+        "AVG2D_FIBE",
+        "AVG2D_KCAL",
+        "AVG2D_PROTEIN",
+        "SUPP_USE",
+        "SUPP_VITC"
+      ],
+      "background": "vitamin_c_background.csv",
+      "dataset": "vitamin_c_2017-2018.csv",
+      "target_definition": "Non-pregnant adults 20+ with serum vitamin C <0.2 mg/dL (11.4 umol/L).",
+      "label_source": "https://www.cdc.gov/nutrition-report/media/pdfs/2026/06/Second-Nutrition-Report-2012.pdf",
+      "feature_set": "two_day_plus_supplements",
+      "metrics": {
+        "roc_auc": 0.8144862630264403,
+        "pr_auc": 0.27309808215935305,
+        "brier_score": 0.05765499734578853,
+        "decision_threshold": 0.06896806721439429,
+        "f1_at_threshold": 0.26959247648902823,
+        "sensitivity_at_threshold": 0.8431372549019608,
+        "specificity_at_threshold": 0.6705710102489019,
+        "prevalence": 0.06948228882833787,
+        "n": 734
+      },
+      "lab_input": "vitamin_c",
+      "lab_unit": "mg/dL",
+      "lab_cutoff": 0.2,
+      "classification_threshold": 0.06896806721439429,
+      "threshold_policy": "highest threshold with >=80% sensitivity on validation; test metrics are independent evaluation",
+      "evaluation_strategy": "stratified_random_holdout",
+      "test_cycle": null,
+      "calibrated": true,
+      "input_ranges": {
+        "RIDAGEYR": [
+          20.0,
+          80.0
+        ],
+        "RIAGENDR": [
+          1.0,
+          2.0
+        ],
+        "BMXBMI": [
+          14.2,
+          86.2
+        ],
+        "AVG2D_VITC": [
+          0.0,
+          748.6
+        ],
+        "AVG2D_FIBE": [
+          0.0,
+          103.39999999999999
+        ],
+        "AVG2D_KCAL": [
+          14.0,
+          8313.0
+        ],
+        "AVG2D_PROTEIN": [
+          1.45,
+          370.83000000000004
+        ],
+        "SUPP_USE": [
+          0.0,
+          1.0
+        ],
+        "SUPP_VITC": [
+          0.0,
+          10460.0
+        ]
+      },
+      "shipped_artifact_audit": {
+        "sha256": "730c4216becaa685b239050693070ba28b113ba05f38554b804f29f1d04d6c71",
+        "holdout": "original stratified random holdout",
+        "in_range_metrics": {
+          "roc_auc": 0.810173344700199,
+          "pr_auc": 0.2732238961282317,
+          "brier_score": 0.05812756914858623,
+          "decision_threshold": 0.06896806721439429,
+          "f1_at_threshold": 0.2733812949640288,
+          "sensitivity_at_threshold": 0.8260869565217391,
+          "specificity_at_threshold": 0.6830065359477124,
+          "prevalence": 0.06990881458966565,
+          "n": 658
+        },
+        "in_range_rows": 658
+      }
+    },
+    "serum_b12": {
+      "status": "low_skill_not_deployable",
+      "artifact": "serum_b12.joblib",
+      "features": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "DR1TVB12",
+        "DR1TPROT",
+        "DR1TFDFE",
+        "DR1TIRON"
+      ],
+      "background": "serum_b12_background.csv",
+      "dataset": "serum_b12_2003-2004.csv",
+      "target_definition": "Non-pregnant adults 20+ with serum B12 <200 pg/mL; method-specific laboratory interpretation still applies.",
+      "label_source": "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/",
+      "feature_set": "one_day",
+      "metrics": {
+        "roc_auc": 0.6164835164835165,
+        "pr_auc": 0.046966201892112654,
+        "brier_score": 0.01975663169708055,
+        "decision_threshold": 0.016890309107174727,
+        "f1_at_threshold": 0.04384485666104553,
+        "sensitivity_at_threshold": 1.0,
+        "specificity_at_threshold": 0.1,
+        "prevalence": 0.02021772939346812,
+        "n": 643
+      },
+      "lab_input": "serum_b12",
+      "lab_unit": "pg/mL",
+      "lab_cutoff": 200.0,
+      "classification_threshold": 0.016890309107174727,
+      "threshold_policy": "highest threshold with >=80% sensitivity on validation; test metrics are independent evaluation",
+      "evaluation_strategy": "stratified_random_holdout",
+      "test_cycle": null,
+      "calibrated": true
+    },
+    "folate": {
+      "status": "insufficient_class_count",
+      "artifact": "folate.joblib"
+    },
+    "zinc": {
+      "status": "low_skill_not_deployable",
+      "artifact": "zinc.joblib",
+      "features": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "AVG2D_ZINC",
+        "AVG2D_PROTEIN",
+        "AVG2D_IRON",
+        "AVG2D_FIBE"
+      ],
+      "background": "zinc_background.csv",
+      "dataset": "zinc_2015-2016.csv",
+      "target_definition": "Non-pregnant adults 20+ with serum zinc below 74 mcg/dL for men or 70 mcg/dL for women; collection time and clinical context remain important.",
+      "label_source": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/",
+      "feature_set": "two_day_average",
+      "metrics": {
+        "roc_auc": 0.5019413287316652,
+        "pr_auc": 0.2941512359077772,
+        "brier_score": 0.20797609296829106,
+        "decision_threshold": 0.2678835809574427,
+        "f1_at_threshold": 0.41924398625429554,
+        "sensitivity_at_threshold": 0.8026315789473685,
+        "specificity_at_threshold": 0.15846994535519127,
+        "prevalence": 0.29343629343629346,
+        "n": 259
+      },
+      "lab_input": "zinc",
+      "lab_unit": "mcg/dL",
+      "lab_cutoff": null,
+      "classification_threshold": 0.2678835809574427,
+      "threshold_policy": "highest threshold with >=80% sensitivity on validation; test metrics are independent evaluation",
+      "evaluation_strategy": "stratified_random_holdout",
+      "test_cycle": null,
+      "calibrated": true
+    },
+    "vitamin_a": {
+      "status": "insufficient_class_count",
+      "artifact": "vitamin_a.joblib"
+    }
+  },
+  "planned_targets": [
+    "ferritin",
+    "vitamin_d",
+    "vitamin_c",
+    "serum_b12",
+    "folate",
+    "zinc",
+    "vitamin_a"
+  ]
+}

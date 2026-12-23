@@ -1,0 +1,167 @@
+{
+  "target": "ferritin <15 ng/mL",
+  "cohort": "Nonpregnant women ages 20\u201349, hs-CRP <=5 mg/L, complete matched inputs",
+  "status": "experimental",
+  "gate": {
+    "min_roc_auc": 0.6,
+    "min_pr_auc_lift": 1.25,
+    "min_specificity": 0.5,
+    "min_sensitivity": 0.7,
+    "required_on": "both test cycles"
+  },
+  "models": {
+    "profile_diet": {
+      "features": [
+        "age",
+        "bmi",
+        "iron_mg",
+        "vitamin_c_mg",
+        "protein_g",
+        "energy_kcal"
+      ],
+      "selected_model": "logistic",
+      "threshold": 0.16797724802390732,
+      "artifact": null,
+      "held_out_results": [
+        {
+          "feature_set": "profile_diet",
+          "model": "logistic",
+          "test_cycle": "2017-2018",
+          "n": 612,
+          "positive": 105,
+          "roc_auc": 0.5471212548135626,
+          "pr_auc": 0.18439838175983042,
+          "prevalence": 0.1715686274509804,
+          "pr_auc_lift": 1.0747791394001545,
+          "sensitivity": 0.8952380952380953,
+          "specificity": 0.14201183431952663,
+          "brier": 0.14250551405521275,
+          "threshold": 0.16797724802390732,
+          "passes_research_gate": false
+        },
+        {
+          "feature_set": "profile_diet",
+          "model": "logistic",
+          "test_cycle": "2021-2023",
+          "n": 507,
+          "positive": 66,
+          "roc_auc": 0.49051741908884766,
+          "pr_auc": 0.13230648734109224,
+          "prevalence": 0.1301775147928994,
+          "pr_auc_lift": 1.0163543800292996,
+          "sensitivity": 0.8787878787878788,
+          "specificity": 0.13378684807256236,
+          "brier": 0.11895192733698005,
+          "threshold": 0.16797724802390732,
+          "passes_research_gate": false
+        }
+      ]
+    },
+    "profile_cbc": {
+      "features": [
+        "age",
+        "bmi",
+        "hemoglobin_g_dl",
+        "mcv_fl",
+        "mch_pg",
+        "rdw_pct"
+      ],
+      "selected_model": "logistic",
+      "threshold": 0.24793808705533799,
+      "artifact": null,
+      "held_out_results": [
+        {
+          "feature_set": "profile_cbc",
+          "model": "logistic",
+          "test_cycle": "2017-2018",
+          "n": 612,
+          "positive": 105,
+          "roc_auc": 0.881299896684512,
+          "pr_auc": 0.6742519423117603,
+          "prevalence": 0.1715686274509804,
+          "pr_auc_lift": 3.9299256066171173,
+          "sensitivity": 0.6857142857142857,
+          "specificity": 0.9092702169625246,
+          "brier": 0.0882048910401372,
+          "threshold": 0.24793808705533799,
+          "passes_research_gate": false
+        },
+        {
+          "feature_set": "profile_cbc",
+          "model": "logistic",
+          "test_cycle": "2021-2023",
+          "n": 507,
+          "positive": 66,
+          "roc_auc": 0.8950731807874664,
+          "pr_auc": 0.6324099983705467,
+          "prevalence": 0.1301775147928994,
+          "pr_auc_lift": 4.858058623846472,
+          "sensitivity": 0.7878787878787878,
+          "specificity": 0.8956916099773242,
+          "brier": 0.0748580157304134,
+          "threshold": 0.24793808705533799,
+          "passes_research_gate": true
+        }
+      ]
+    },
+    "profile_diet_cbc": {
+      "features": [
+        "age",
+        "bmi",
+        "iron_mg",
+        "vitamin_c_mg",
+        "protein_g",
+        "energy_kcal",
+        "hemoglobin_g_dl",
+        "mcv_fl",
+        "mch_pg",
+        "rdw_pct"
+      ],
+      "selected_model": "logistic",
+      "threshold": 0.21059747851579608,
+      "artifact": "iron_profile_diet_cbc.joblib",
+      "held_out_results": [
+        {
+          "feature_set": "profile_diet_cbc",
+          "model": "logistic",
+          "test_cycle": "2017-2018",
+          "n": 612,
+          "positive": 105,
+          "roc_auc": 0.8722832722832722,
+          "pr_auc": 0.6702812510317024,
+          "prevalence": 0.1715686274509804,
+          "pr_auc_lift": 3.9067821488704944,
+          "sensitivity": 0.7238095238095238,
+          "specificity": 0.8658777120315582,
+          "brier": 0.0891661022068102,
+          "threshold": 0.21059747851579608,
+          "passes_research_gate": true
+        },
+        {
+          "feature_set": "profile_diet_cbc",
+          "model": "logistic",
+          "test_cycle": "2021-2023",
+          "n": 507,
+          "positive": 66,
+          "roc_auc": 0.8851783137497423,
+          "pr_auc": 0.6131062293825124,
+          "prevalence": 0.1301775147928994,
+          "pr_auc_lift": 4.709770580256572,
+          "sensitivity": 0.7878787878787878,
+          "specificity": 0.8390022675736961,
+          "brier": 0.07687922673004612,
+          "threshold": 0.21059747851579608,
+          "passes_research_gate": true
+        }
+      ]
+    }
+  },
+  "versions": {
+    "python": "3.13.18",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.4.1",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "joblib": "1.6.0"
+  }
+}

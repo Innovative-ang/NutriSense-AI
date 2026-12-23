@@ -1,0 +1,395 @@
+{
+  "ferritin": {
+    "approved_label_rule": "Non-pregnant adults 20+ with ferritin <15 ng/mL and hs-CRP <=5 mg/L; rows with elevated inflammation are excluded.",
+    "label_source": "https://www.who.int/publications/i/item/9789240000124",
+    "feature_sets": {
+      "one_day": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "DR1TIRON",
+        "DR1TVC",
+        "DR1TPROT",
+        "DR1TZINC",
+        "DR1TFDFE"
+      ],
+      "two_day_average": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "AVG2D_IRON",
+        "AVG2D_VITC",
+        "AVG2D_PROTEIN",
+        "AVG2D_ZINC",
+        "AVG2D_FDFE"
+      ],
+      "two_day_plus_supplements": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "AVG2D_IRON",
+        "AVG2D_VITC",
+        "AVG2D_PROTEIN",
+        "AVG2D_ZINC",
+        "AVG2D_FDFE",
+        "SUPP_USE",
+        "SUPP_IRON",
+        "SUPP_VITC",
+        "SUPP_VITD",
+        "SUPP_B12",
+        "SUPP_FOLATE_DFE",
+        "SUPP_ZINC"
+      ]
+    },
+    "features": [
+      "RIDAGEYR",
+      "RIAGENDR",
+      "BMXBMI",
+      "DR1TIRON",
+      "DR1TVC",
+      "DR1TPROT",
+      "DR1TZINC",
+      "DR1TFDFE"
+    ],
+    "dataset": "ferritin_2015-2016.csv;ferritin_2017-2018.csv",
+    "target_marker": "LBXFER",
+    "holdout_cycle": "2017-2018",
+    "target_unit": "ng/mL",
+    "cutoff": 15.0,
+    "cutoff_by_gender": null,
+    "lab_input": "ferritin",
+    "lab_unit": "ng/mL",
+    "lab_cutoff": 15.0,
+    "n_rows": 4729,
+    "positive_cases": 402,
+    "negative_cases": 4327,
+    "bayesian_update_enabled": false,
+    "notes": "Biomarker-defined labels are the supervised target, so this same lab result is not independently re-used as Bayesian evidence. NHANES supplement totals are 30-day mean daily amounts; confirmed non-users are set to zero, while unknown/refused and unreported amounts remain missing."
+  },
+  "vitamin_d": {
+    "approved_label_rule": "Non-pregnant adults 20+ with serum 25(OH)D <30 nmol/L, the National Academies/FNB risk-of-deficiency threshold summarized by NIH ODS.",
+    "label_source": "https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/",
+    "feature_sets": {
+      "one_day": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "DR1TVD",
+        "DR1TTFAT",
+        "DR1TPROT",
+        "DR1TKCAL"
+      ],
+      "two_day_average": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "AVG2D_VITD",
+        "AVG2D_TFAT",
+        "AVG2D_PROTEIN",
+        "AVG2D_KCAL"
+      ],
+      "two_day_plus_supplements": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "AVG2D_VITD",
+        "AVG2D_TFAT",
+        "AVG2D_PROTEIN",
+        "AVG2D_KCAL",
+        "SUPP_USE",
+        "SUPP_VITD"
+      ]
+    },
+    "features": [
+      "RIDAGEYR",
+      "RIAGENDR",
+      "BMXBMI",
+      "DR1TVD",
+      "DR1TTFAT",
+      "DR1TPROT",
+      "DR1TKCAL"
+    ],
+    "dataset": "vitamin_d_2015-2016.csv;vitamin_d_2017-2018.csv",
+    "target_marker": "LBXVIDMS",
+    "holdout_cycle": "2017-2018",
+    "target_unit": "nmol/L",
+    "cutoff": 30.0,
+    "cutoff_by_gender": null,
+    "lab_input": "vitamin_d",
+    "lab_unit": "nmol/L",
+    "lab_cutoff": 30.0,
+    "n_rows": 10059,
+    "positive_cases": 793,
+    "negative_cases": 9266,
+    "bayesian_update_enabled": false,
+    "notes": "Biomarker-defined labels are the supervised target, so this same lab result is not independently re-used as Bayesian evidence. NHANES supplement totals are 30-day mean daily amounts; confirmed non-users are set to zero, while unknown/refused and unreported amounts remain missing."
+  },
+  "vitamin_c": {
+    "approved_label_rule": "Non-pregnant adults 20+ with serum vitamin C <0.2 mg/dL (11.4 umol/L).",
+    "label_source": "https://www.cdc.gov/nutrition-report/media/pdfs/2026/06/Second-Nutrition-Report-2012.pdf",
+    "feature_sets": {
+      "one_day": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "DR1TVC",
+        "DR1TFIBE",
+        "DR1TKCAL",
+        "DR1TPROT"
+      ],
+      "two_day_average": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "AVG2D_VITC",
+        "AVG2D_FIBE",
+        "AVG2D_KCAL",
+        "AVG2D_PROTEIN"
+      ],
+      "two_day_plus_supplements": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "AVG2D_VITC",
+        "AVG2D_FIBE",
+        "AVG2D_KCAL",
+        "AVG2D_PROTEIN",
+        "SUPP_USE",
+        "SUPP_VITC"
+      ]
+    },
+    "features": [
+      "RIDAGEYR",
+      "RIAGENDR",
+      "BMXBMI",
+      "DR1TVC",
+      "DR1TFIBE",
+      "DR1TKCAL",
+      "DR1TPROT"
+    ],
+    "dataset": "vitamin_c_2017-2018.csv",
+    "target_marker": "LBXVIC",
+    "holdout_cycle": null,
+    "target_unit": "mg/dL",
+    "cutoff": 0.2,
+    "cutoff_by_gender": null,
+    "lab_input": "vitamin_c",
+    "lab_unit": "mg/dL",
+    "lab_cutoff": 0.2,
+    "n_rows": 4888,
+    "positive_cases": 341,
+    "negative_cases": 4547,
+    "bayesian_update_enabled": false,
+    "notes": "Biomarker-defined labels are the supervised target, so this same lab result is not independently re-used as Bayesian evidence. NHANES supplement totals are 30-day mean daily amounts; confirmed non-users are set to zero, while unknown/refused and unreported amounts remain missing."
+  },
+  "serum_b12": {
+    "approved_label_rule": "Non-pregnant adults 20+ with serum B12 <200 pg/mL; method-specific laboratory interpretation still applies.",
+    "label_source": "https://ods.od.nih.gov/factsheets/VitaminB12-HealthProfessional/",
+    "feature_sets": {
+      "one_day": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "DR1TVB12",
+        "DR1TPROT",
+        "DR1TFDFE",
+        "DR1TIRON"
+      ],
+      "two_day_average": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "AVG2D_VB12",
+        "AVG2D_PROTEIN",
+        "AVG2D_FDFE",
+        "AVG2D_IRON"
+      ]
+    },
+    "features": [
+      "RIDAGEYR",
+      "RIAGENDR",
+      "BMXBMI",
+      "DR1TVB12",
+      "DR1TPROT",
+      "DR1TFDFE",
+      "DR1TIRON"
+    ],
+    "dataset": "serum_b12_2003-2004.csv",
+    "target_marker": "LBXB12",
+    "holdout_cycle": null,
+    "target_unit": "pg/mL",
+    "cutoff": 200.0,
+    "cutoff_by_gender": null,
+    "lab_input": "serum_b12",
+    "lab_unit": "pg/mL",
+    "lab_cutoff": 200.0,
+    "n_rows": 4286,
+    "positive_cases": 89,
+    "negative_cases": 4197,
+    "bayesian_update_enabled": false,
+    "notes": "Biomarker-defined labels are the supervised target, so this same lab result is not independently re-used as Bayesian evidence. NHANES supplement totals are 30-day mean daily amounts; confirmed non-users are set to zero, while unknown/refused and unreported amounts remain missing."
+  },
+  "folate": {
+    "approved_label_rule": "Non-pregnant adults 20+ with serum total folate below 3 ng/mL, a level below the NIH ODS adequacy threshold.",
+    "label_source": "https://ods.od.nih.gov/factsheets/folate-healthprofessional/",
+    "feature_sets": {
+      "one_day": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "DR1TFDFE",
+        "DR1TVB12",
+        "DR1TPROT"
+      ],
+      "two_day_average": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "AVG2D_FDFE",
+        "AVG2D_VB12",
+        "AVG2D_PROTEIN"
+      ],
+      "two_day_plus_supplements": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "AVG2D_FDFE",
+        "AVG2D_VB12",
+        "AVG2D_PROTEIN",
+        "SUPP_USE",
+        "SUPP_FOLATE_DFE",
+        "SUPP_B12"
+      ]
+    },
+    "features": [
+      "RIDAGEYR",
+      "RIAGENDR",
+      "BMXBMI",
+      "DR1TFDFE",
+      "DR1TVB12",
+      "DR1TPROT"
+    ],
+    "dataset": "serum_folate_2017-2018.csv",
+    "target_marker": "LBDFOT",
+    "holdout_cycle": null,
+    "target_unit": "ng/mL",
+    "cutoff": 3.0,
+    "cutoff_by_gender": null,
+    "lab_input": "folate",
+    "lab_unit": "ng/mL",
+    "lab_cutoff": 3.0,
+    "n_rows": 3033,
+    "positive_cases": 7,
+    "negative_cases": 3026,
+    "bayesian_update_enabled": false,
+    "notes": "Biomarker-defined labels are the supervised target, so this same lab result is not independently re-used as Bayesian evidence. NHANES supplement totals are 30-day mean daily amounts; confirmed non-users are set to zero, while unknown/refused and unreported amounts remain missing."
+  },
+  "zinc": {
+    "approved_label_rule": "Non-pregnant adults 20+ with serum zinc below 74 mcg/dL for men or 70 mcg/dL for women; collection time and clinical context remain important.",
+    "label_source": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/",
+    "feature_sets": {
+      "one_day": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "DR1TZINC",
+        "DR1TPROT",
+        "DR1TIRON",
+        "DR1TFIBE"
+      ],
+      "two_day_average": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "AVG2D_ZINC",
+        "AVG2D_PROTEIN",
+        "AVG2D_IRON",
+        "AVG2D_FIBE"
+      ],
+      "two_day_plus_supplements": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "AVG2D_ZINC",
+        "AVG2D_PROTEIN",
+        "AVG2D_IRON",
+        "AVG2D_FIBE",
+        "SUPP_USE",
+        "SUPP_ZINC"
+      ]
+    },
+    "features": [
+      "RIDAGEYR",
+      "RIAGENDR",
+      "BMXBMI",
+      "DR1TZINC",
+      "DR1TPROT",
+      "DR1TIRON",
+      "DR1TFIBE"
+    ],
+    "dataset": "zinc_2015-2016.csv",
+    "target_marker": "LBXSZN",
+    "holdout_cycle": null,
+    "target_unit": "mcg/dL",
+    "cutoff": null,
+    "cutoff_by_gender": {
+      "1": 74.0,
+      "2": 70.0
+    },
+    "lab_input": "zinc",
+    "lab_unit": "mcg/dL",
+    "lab_cutoff": null,
+    "n_rows": 1724,
+    "positive_cases": 508,
+    "negative_cases": 1216,
+    "bayesian_update_enabled": false,
+    "notes": "Biomarker-defined labels are the supervised target, so this same lab result is not independently re-used as Bayesian evidence. NHANES supplement totals are 30-day mean daily amounts; confirmed non-users are set to zero, while unknown/refused and unreported amounts remain missing."
+  },
+  "vitamin_a": {
+    "approved_label_rule": "Non-pregnant adults 20+ with serum retinol below 20 ug/dL (approximately 0.70 umol/L), a WHO population-research cutoff for subclinical vitamin A deficiency.",
+    "label_source": "https://apps.who.int/nutrition/landscape/help.aspx?helpid=415&menu=0",
+    "feature_sets": {
+      "one_day": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "DR1TVARA",
+        "DR1TRET",
+        "DR1TTFAT",
+        "DR1TPROT"
+      ],
+      "two_day_average": [
+        "RIDAGEYR",
+        "RIAGENDR",
+        "BMXBMI",
+        "AVG2D_VARA",
+        "AVG2D_RET",
+        "AVG2D_TFAT",
+        "AVG2D_PROTEIN"
+      ]
+    },
+    "features": [
+      "RIDAGEYR",
+      "RIAGENDR",
+      "BMXBMI",
+      "DR1TVARA",
+      "DR1TRET",
+      "DR1TTFAT",
+      "DR1TPROT"
+    ],
+    "dataset": "vitamin_a_2017-2018.csv",
+    "target_marker": "LBXVIA",
+    "holdout_cycle": null,
+    "target_unit": "ug/dL",
+    "cutoff": 20.0,
+    "cutoff_by_gender": null,
+    "lab_input": "vitamin_a",
+    "lab_unit": "ug/dL",
+    "lab_cutoff": 20.0,
+    "n_rows": 4930,
+    "positive_cases": 18,
+    "negative_cases": 4912,
+    "bayesian_update_enabled": false,
+    "notes": "Biomarker-defined labels are the supervised target, so this same lab result is not independently re-used as Bayesian evidence. NHANES supplement totals are 30-day mean daily amounts; confirmed non-users are set to zero, while unknown/refused and unreported amounts remain missing."
+  }
+}
